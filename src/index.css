@@ -1,0 +1,38 @@
+/* ===== TAILWIND IMPORTS =====
+   These three lines load all of Tailwind's styles.
+   Without these, Tailwind classes won't work. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== GLOBAL STYLES ===== */
+html {
+  scroll-behavior: smooth; /* Makes anchor links scroll smoothly */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Includes padding in element width/height */
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff8f0; /* Warm cream background */
+  color: #374151;
+}
+
+/* ===== CUSTOM SCROLLBAR (cute pink style) ===== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #fff0f3;
+}
+::-webkit-scrollbar-thumb {
+  background: #ffaac8;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff6b9d;
+}
